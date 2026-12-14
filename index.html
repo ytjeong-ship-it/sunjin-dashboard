@@ -210,7 +210,7 @@ html {
             background-color: #1e293b;
         }
 
-        /* 🎯 [신규] 공헌이익 농가 리스트 — 2단 헤더 계단식 고정
+        /* 🎯 [신규] 영업이익 농가 리스트 — 2단 헤더 계단식 고정
            .sticky-table th (0,1,1) 보다 특정도가 높아야 top 값이 덮어써짐 */
         .contrib-dual-head thead tr:nth-child(1) th {
             top: 0;
@@ -503,7 +503,7 @@ html {
 
     <main class="flex-1 max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col gap-6 mt-28">
 
-        <!-- 🎯 [신규] 공헌이익 분석 복귀 배너 (타 탭 이동 중에만 표시) -->
+        <!-- 🎯 [신규] 영업이익 분석 복귀 배너 (타 탭 이동 중에만 표시) -->
         <div id="contrib-return-banner" class="hidden fixed bottom-5 left-5 z-50 no-print">
             <button type="button" onclick="returnToContribAnalysis()"
                 class="flex items-center gap-2.5 pl-3 pr-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-2xl shadow-2xl border border-slate-600 transition max-w-[92vw]">
@@ -1764,7 +1764,7 @@ html {
     </div>
 </div>
 
-            <!-- 12개 컬럼 공헌이익 분석 sticky 리포트 테이블 -->
+            <!-- 12개 컬럼 영업이익 분석 sticky 리포트 테이블 -->
             <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
                 <!-- 🎯 [신규] 농장 리스트 엑셀 다운로드 -->
                 <div class="flex items-center justify-between gap-2 px-4 py-2 bg-slate-50 border-b border-slate-200">
@@ -1798,8 +1798,8 @@ html {
                                 <th id="contrib-th-grade" class="sticky top-0 bg-slate-800 py-2.5 border-r border-slate-700 cursor-pointer hover:bg-slate-700 transition" onclick="sortContribTable('grade')">관리등급 <span class="contrib-sort-ind">⇳</span></th>
                                 <th id="contrib-th-revenue" class="sticky top-0 bg-slate-800 py-2.5 border-r border-slate-700 cursor-pointer hover:bg-slate-700 transition" onclick="sortContribTable('revenue')">매출액 <span class="contrib-sort-ind">⇳</span></th>
                                 <th id="contrib-th-totalCost" class="sticky top-0 bg-slate-800 py-2.5 border-r border-slate-700 cursor-pointer hover:bg-slate-700 transition" onclick="sortContribTable('totalCost')">매출원가 <span class="contrib-sort-ind">⇳</span></th>
-                                <th id="contrib-th-profit" class="sticky top-0 bg-slate-800 py-2.5 border-r border-slate-700 text-emerald-300 cursor-pointer hover:bg-slate-700 transition" onclick="sortContribTable('profit')">공헌이익 <span class="contrib-sort-ind">⇳</span></th>
-                                <th id="contrib-th-totalProfit" class="sticky top-0 bg-sunjin-red py-2.5 text-white font-extrabold cursor-pointer hover:bg-red-700 transition" onclick="sortContribTable('totalProfit')">총 공헌이익 <span class="contrib-sort-ind">⇳</span></th>
+                                <th id="contrib-th-profit" class="sticky top-0 bg-slate-800 py-2.5 border-r border-slate-700 text-emerald-300 cursor-pointer hover:bg-slate-700 transition" onclick="sortContribTable('profit')">영업이익 <span class="contrib-sort-ind">⇳</span></th>
+                                <th id="contrib-th-totalProfit" class="sticky top-0 bg-sunjin-red py-2.5 text-white font-extrabold cursor-pointer hover:bg-red-700 transition" onclick="sortContribTable('totalProfit')">총 영업이익 <span class="contrib-sort-ind">⇳</span></th>
                             </tr>
                         </thead>
                         <tbody id="contrib-table-body" class="divide-y divide-slate-100 bg-white font-medium text-slate-700">
@@ -1809,7 +1809,7 @@ html {
                 </div>
             </div>
         </div>
-        <!-- 공헌이익 상세 시뮬레이션 인라인 카드 -->
+        <!-- 영업이익 상세 시뮬레이션 인라인 카드 -->
 <div id="contrib-inline-detail-section" class="hidden bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden fade-in-section">
     <!-- 모달 헤더 -->
     <div class="bg-slate-800 text-white p-4 flex justify-between items-center">
@@ -1818,7 +1818,7 @@ html {
             <div>
                 <span id="contrib-inline-badge" class="bg-white/20 text-white font-bold px-2.5 py-0.5 rounded-full text-[10px]"></span>
                 <span id="contrib-inline-welfare-badge" class="hidden bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-black px-2 py-0.5 rounded-full text-[10px] ms-1">동물복지</span>
-                <h3 id="contrib-inline-title" class="text-base font-black text-white">농장 공헌이익 상세 및 개별 시뮬레이션 보고서</h3>
+                <h3 id="contrib-inline-title" class="text-base font-black text-white">농장 영업이익 상세 및 개별 시뮬레이션 보고서</h3>
             </div>
         </div>
         <!-- 🎯 [추가] 농장 의견 버튼 + 닫기 버튼 그룹 -->
@@ -1868,7 +1868,7 @@ html {
         <h4 id="sim-kpi-mcost" class="text-sm font-black text-slate-900 mt-0.5 truncate">- 원</h4>
     </div>
     <div class="bg-emerald-50 p-2.5 rounded-xl border border-emerald-200 text-center shadow-sm">
-        <p class="text-[9px] font-extrabold text-emerald-700 tracking-wide truncate">③ 두당 공헌이익</p>
+        <p class="text-[9px] font-extrabold text-emerald-700 tracking-wide truncate">③ 두당 영업이익</p>
         <h4 id="sim-kpi-mprofit" class="text-sm font-black text-emerald-900 mt-0.5 truncate">- 원</h4>
     </div>
     <div class="bg-amber-50 p-2.5 rounded-xl border border-amber-200 text-center shadow-sm">
@@ -2387,7 +2387,7 @@ let currentSortField = 'medicineCost';
                 selectedStartYM = startObj ? startObj.month : startVal;
                 selectedEndYM = endObj ? endObj.month : endVal;
 
-                // 🎯 선택 구간이 최근 3개월/6개월/전체와 같으면 해당 버튼을 활성 표시 (공헌이익 탭에서 넘어온 경우 포함)
+                // 🎯 선택 구간이 최근 3개월/6개월/전체와 같으면 해당 버튼을 활성 표시 (영업이익 탭에서 넘어온 경우 포함)
                 const firstIso = toIsoMonthStr(mappings.costTrend[0].month);
                 const isoAt = idx => toIsoMonthStr((mappings.costTrend[Math.max(0, idx)] || mappings.costTrend[0]).month);
                 let matchedMode = 'custom';
@@ -2424,7 +2424,7 @@ let currentSortField = 'medicineCost';
         const ratioLabels = ['백신', '항생제', '치료제', '영양제', '기타외품'];
         const ratioColors = ['#818cf8', '#fb7185', '#34d399', '#60a5fa', '#94a3b8'];
 
-        // 🎯 등급 색상 단일 소스 — 종합 대시보드 / 공헌이익 탭 / 배지 / 모든 차트가 이 값을 참조
+        // 🎯 등급 색상 단일 소스 — 종합 대시보드 / 영업이익 탭 / 배지 / 모든 차트가 이 값을 참조
         //    C·D 2색은 색각이상 판독 검증(ΔE) 결과에 따라 보정됨
         const gradeColors = {
             'A': '#64B41E',
@@ -2678,7 +2678,7 @@ function openCommentDrawer() {
     const drawer = document.getElementById('comment-drawer');
     if (!drawer) return;
 
-    // 🎯 [추가] 공헌이익 분석 탭에서 열린 경우 상세 카드의 농장코드를 우선 사용
+    // 🎯 [추가] 영업이익 분석 탭에서 열린 경우 상세 카드의 농장코드를 우선 사용
     if (currentMainTab === 'contribution' && currentModalFarmCode) {
         currentSelectedFarmCode = currentModalFarmCode;
     }
@@ -3166,7 +3166,7 @@ function switchMainTab(tab) {
     accumulateUsage();   // 🎯 이전 탭 이용시간 마감 후 전환
     currentMainTab = tab;
 
-    // 1. 메인 뷰 4종 (종합대시보드 / 차트분석 / 정산성적 / 공헌이익분석) 토글
+    // 1. 메인 뷰 4종 (종합대시보드 / 차트분석 / 정산성적 / 영업이익분석) 토글
     const dView = document.getElementById('dashboard-view');
     const cView = document.getElementById('chart-analysis-view');
     const sView = document.getElementById('settlement-analysis-view');
@@ -3177,7 +3177,7 @@ function switchMainTab(tab) {
     if (sView) sView.classList.toggle('hidden', tab !== 'settlement');
     if (cpView) cpView.classList.toggle('hidden', tab !== 'contribution');
 
-    // 🎯 2. [핵심] 탭 이동 시 농장별 공헌이익 시뮬레이션 보고서 및 대시보드 상세카드 닫기
+    // 🎯 2. [핵심] 탭 이동 시 농장별 영업이익 시뮬레이션 보고서 및 대시보드 상세카드 닫기
     const contribModalEl = document.getElementById('contrib-inline-detail-section');
     const inlineDetailEl = document.getElementById('inline-detail-section');
 
@@ -3207,7 +3207,7 @@ function switchMainTab(tab) {
     if (tab === 'chart') renderAdvancedAnalysisCharts();
     if (tab === 'contribution') initContributionAnalysisTab();
 
-    // 🎯 [추가] 공헌이익 탭으로 돌아오면 복귀 배너를 감춘다.
+    // 🎯 [추가] 영업이익 탭으로 돌아오면 복귀 배너를 감춘다.
     //    contribReturnCtx 는 지우지 않는다 — returnToContribAnalysis() 가 이 함수를 먼저 호출한 뒤
     //    보관된 값으로 조회 조건을 복원하기 때문이다.
     if (tab === 'contribution' && typeof hideContribReturnBanner === 'function') {
@@ -3447,7 +3447,7 @@ function fetchGoogleSheetData(isManual = false, isLoginAttempt = false) {
         return [];
     });
 
-    // 3. 공헌이익 분석 기준정보 사전 수신 요청 (p3 추가)
+    // 3. 영업이익 분석 기준정보 사전 수신 요청 (p3 추가)
     const contribUrl = new URL(GOOGLE_SHEET_API_URL.trim());
     contribUrl.searchParams.set('action', 'getContributionBaseInfo');
     contribUrl.searchParams.set('email', currentUserEmail);
@@ -3455,7 +3455,7 @@ function fetchGoogleSheetData(isManual = false, isLoginAttempt = false) {
     contribUrl.searchParams.set('t', new Date().getTime());
 
     const p3 = fetchJsonWithRetry(contribUrl.toString()).catch(err => {
-        console.error("공헌이익 기준정보 수신 오류:", err);
+        console.error("영업이익 기준정보 수신 오류:", err);
         return {};
     });
 
@@ -3502,7 +3502,7 @@ function fetchGoogleSheetData(isManual = false, isLoginAttempt = false) {
             generateSettlementFarmStats();
             fetchSettlementData();
 
-                        // 🎯 사전 수신된 공헌이익 기준정보 및 수매가 테이블 메모리 바인딩
+                        // 🎯 사전 수신된 영업이익 기준정보 및 수매가 테이블 메모리 바인딩
             if (contribData && contribData.baseInfo) contribBaseInfoRows = contribData.baseInfo;
             if (contribData && contribData.priceTable) contribPriceTableRows = contribData.priceTable;
             contribBaseCostIndex = null;   // 🎯 [추가] 연월별 운반비/간접비 인덱스 캐시 무효화
@@ -8133,7 +8133,7 @@ setInterval(function () {
     flushUsage('진행중');
 }, USAGE_HEARTBEAT_MS);
 // =================================================================
-// 🎯 공헌이익 분석 전용 자바스크립트 엔진 (인라인 카드 및 드롭다운 체크박스 통합)
+// 🎯 영업이익 분석 전용 자바스크립트 엔진 (인라인 카드 및 드롭다운 체크박스 통합)
 // =================================================================
 let contribBaseInfoRows = [];
 let contribPriceTableRows = [];
@@ -8209,7 +8209,7 @@ function setContribBenchScope(scope) {
 // 🎯 [신규] 도넛 클릭으로 선택된 관리등급 ('' = 전체)
 //    렌더 시점에만 적용되며 contribCalculatedList 는 변경하지 않는다.
 let contribGradeFilter = '';
-// 🎯 [신규] 공헌이익 → 타 탭 이동 시 복귀 정보
+// 🎯 [신규] 영업이익 → 타 탭 이동 시 복귀 정보
 //    탭을 되돌리면 initContributionAnalysisTab()이 조회 조건을 초기화하므로 직접 보관한다.
 let contribReturnCtx = null;
 let currentModalFarmCode = "";
@@ -8279,7 +8279,7 @@ function initContributionAnalysisTab() {
 }
 
 // =================================================================
-// 🎯 [신규] 공헌이익 탭 1회성 보정 — ① 상세 카드 위치 ② 단가 입력 반영 시점
+// 🎯 [신규] 영업이익 탭 1회성 보정 — ① 상세 카드 위치 ② 단가 입력 반영 시점
 //    HTML 을 직접 고치는 대신 런타임에 처리한다. 여러 번 호출해도 안전하다.
 // =================================================================
 function setupContribTabOnce() {
@@ -8377,7 +8377,7 @@ function applyFeedPriceGuide(marketPrice, feedPrice) {
     if (typeof applyContributionFilters === 'function') applyContributionFilters();
 }
 
-// 🎯 [신규] 공헌이익 탭 — 일반 권한 사용자의 소속 사업부 목록 (관리자 또는 매칭 없음 → [])
+// 🎯 [신규] 영업이익 탭 — 일반 권한 사용자의 소속 사업부 목록 (관리자 또는 매칭 없음 → [])
 function getContribMyDepts() {
     const depts = [...new Set((settlementRawData || []).map(r => r["사업부"]))].filter(Boolean).sort();
     const userRole = String((window.currentUser ? window.currentUser.role : "") || (sessionStorage.getItem('user_role') || "일반")).toLowerCase();
@@ -8431,7 +8431,7 @@ function buildContribPriceIndex() {
         ? contribPriceTableRows : [];
 
     if (src.length <= 1) {
-        console.warn('[공헌이익] 자돈 수매 테이블(priceTable) 미수신 → 자돈수매비 0원 처리');
+        console.warn('[영업이익] 자돈 수매 테이블(priceTable) 미수신 → 자돈수매비 0원 처리');
         return out;
     }
 
@@ -8465,9 +8465,9 @@ function buildContribPriceIndex() {
     out.rows.sort((a, b) => a.minP - b.minP);
 
     if (out.rows.length === 0) {
-        console.warn('[공헌이익] 자돈 수매 테이블 유효행 없음 → 자돈수매비 0원 처리. 인식 헤더:', headers);
+        console.warn('[영업이익] 자돈 수매 테이블 유효행 없음 → 자돈수매비 0원 처리. 인식 헤더:', headers);
     } else {
-        console.log(`[공헌이익] 자돈 수매 테이블 ${out.rows.length}구간 로드 (값 열: ${out.colSource}, 범위 ${out.rows[0].minP.toLocaleString()} ~ ${out.rows[out.rows.length - 1].maxP.toLocaleString()})`);
+        console.log(`[영업이익] 자돈 수매 테이블 ${out.rows.length}구간 로드 (값 열: ${out.colSource}, 범위 ${out.rows[0].minP.toLocaleString()} ~ ${out.rows[out.rows.length - 1].maxP.toLocaleString()})`);
     }
 
     return out;
@@ -8511,7 +8511,7 @@ function buildContribBaseCostIndex() {
     const idx = {};
     const src = (typeof contribBaseInfoRows !== 'undefined' && Array.isArray(contribBaseInfoRows)) ? contribBaseInfoRows : [];
     if (src.length === 0) {
-        console.warn('[공헌이익] 기준정보(baseInfo) 미수신 → 운반비/간접·관리비 0원 처리');
+        console.warn('[영업이익] 기준정보(baseInfo) 미수신 → 운반비/간접·관리비 0원 처리');
         return idx;
     }
 
@@ -8559,7 +8559,7 @@ function buildContribBaseCostIndex() {
     const kAdmin    = kMfgAdmin ? null : find(['관리비']);
 
     if (!kYm && !(kYear && kMonth)) {
-        console.warn('[공헌이익] 기준정보에서 연월 컬럼을 찾지 못했습니다. 인식된 헤더:', headers);
+        console.warn('[영업이익] 기준정보에서 연월 컬럼을 찾지 못했습니다. 인식된 헤더:', headers);
         return idx;
     }
 
@@ -8644,9 +8644,9 @@ function computeContribCostBreakdown(p) {
 
     const totalCost   = pigCost + lossCost + feedCost + entrustCost + medCost + transCost + indirectCost;
     const revenue     = marketPrice * (payRate / 100) * outWeight;          // 매출액
-    const profit      = revenue - totalCost;                                 // 공헌이익
+    const profit      = revenue - totalCost;                                 // 영업이익
     const bepCost     = (outWeight > 0 && payRate > 0) ? (totalCost / outWeight / (payRate / 100)) : 0;
-    const totalProfit = profit * outHeads;                                   // 총 공헌이익
+    const totalProfit = profit * outHeads;                                   // 총 영업이익
 
     return {
         pigletBase, pigCost, lossCost, feedCost, entrustCost, medCost,
@@ -8654,10 +8654,10 @@ function computeContribCostBreakdown(p) {
         totalCost, revenue, profit, bepCost, totalProfit
     };
 }
-// 🎯 [신규] 공헌이익 탭 전용 약품비 맵 (종합 대시보드 기간 필터와 완전 분리)
+// 🎯 [신규] 영업이익 탭 전용 약품비 맵 (종합 대시보드 기간 필터와 완전 분리)
 //   · 원천   : parsedData[].purchaseVals[] (월별 약품매입액) / headcountVals[] (월별 입식두수)
 //              → d.medicineCost 는 대시보드 필터가 덮어쓰므로 사용하지 않음
-//   · 기준창 : 공헌이익 탭 조회 기간과 동일 (데이터 보유 범위 내로 보정)
+//   · 기준창 : 영업이익 탭 조회 기간과 동일 (데이터 보유 범위 내로 보정)
 //   · 농장값 : Σ약품매입액 ÷ Σ입식두수
 //   · 사업부 : 소속 농장 전체의 Σ약품매입액 ÷ Σ입식두수 (두수 가중평균)
 function buildContribMedicineMaps(startYM, endYM, srcData) {
@@ -8670,7 +8670,7 @@ function buildContribMedicineMaps(startYM, endYM, srcData) {
     };
 
     if (!Array.isArray(medSrc) || medSrc.length === 0) {
-        console.warn('[공헌이익] 약품비 원천(parsedData) 없음 → 약품비 0원 처리');
+        console.warn('[영업이익] 약품비 원천(parsedData) 없음 → 약품비 0원 처리');
         return result;
     }
 
@@ -8680,7 +8680,7 @@ function buildContribMedicineMaps(startYM, endYM, srcData) {
                        ? mappings.headcount.map(m => toIsoMonthStr(m.month)) : [];
 
     if (purMonths.length === 0 || headMonths.length === 0) {
-        console.warn('[공헌이익] 약품비 월별 컬럼 매핑 없음 → 약품비 0원 처리');
+        console.warn('[영업이익] 약품비 월별 컬럼 매핑 없음 → 약품비 0원 처리');
         return result;
     }
 
@@ -8693,7 +8693,7 @@ function buildContribMedicineMaps(startYM, endYM, srcData) {
 
     const dataMonths = Object.keys(monthHasData).sort();
     if (dataMonths.length === 0) {
-        console.warn('[공헌이익] 약품매입액 실측 데이터 없음 → 약품비 0원 처리');
+        console.warn('[영업이익] 약품매입액 실측 데이터 없음 → 약품비 0원 처리');
         return result;
     }
 
@@ -8702,7 +8702,7 @@ function buildContribMedicineMaps(startYM, endYM, srcData) {
     result.dataStartYM = dataMinYM;
     result.dataEndYM = dataMaxYM;
 
-    // 2. 기준 창 : 공헌이익 조회 기간과 동일 (약품비 분석 탭에서 같은 기간 조회 시 '평균 입식 두당 약품비'와 일치)
+    // 2. 기준 창 : 영업이익 조회 기간과 동일 (약품비 분석 탭에서 같은 기간 조회 시 '평균 입식 두당 약품비'와 일치)
     //    데이터 보유 범위와 겹치는 구간만 사용, 전혀 겹치지 않으면 보유 범위 전체(사업부 평균 산출용)
     const isYM = v => /^\d{4}-\d{2}$/.test(v);
     let winStart = String(startYM || '').trim();
@@ -8723,7 +8723,7 @@ function buildContribMedicineMaps(startYM, endYM, srcData) {
     result.windowEnd = winEnd;
 
     if (result.clamped) {
-        console.warn(`[공헌이익] 조회 기간이 약품비 데이터 범위(${dataMinYM} ~ ${dataMaxYM})를 벗어나 ${winStart} ~ ${winEnd} 로 보정되었습니다.`);
+        console.warn(`[영업이익] 조회 기간이 약품비 데이터 범위(${dataMinYM} ~ ${dataMaxYM})를 벗어나 ${winStart} ~ ${winEnd} 로 보정되었습니다.`);
     }
 
     // 3. 농장별 / 사업부별 기간 누계 합산
@@ -8906,7 +8906,7 @@ function syncContribQuickBtnStyle() {
     });
 }
 
-// 🎯 2. 공헌이익 분석 실시간 필터 및 계산 메인 함수
+// 🎯 2. 영업이익 분석 실시간 필터 및 계산 메인 함수
 function applyContributionFilters(isManualTrigger = false) {
     contribGradeFilter = '';          // 🎯 [추가] 조회 조건이 바뀌면 등급 필터 해제
     syncContribQuickBtnStyle();       // 🎯 [추가] 수동 기간 변경 시 빠른 기간 버튼 강조 해제
@@ -8944,13 +8944,13 @@ function applyContributionFilters(isManualTrigger = false) {
         return;
     }
 
-    // 🎯 3. 실제 수치가 채워진 경우에만 조건 필터링 및 공헌이익 자동 연산
+    // 🎯 3. 실제 수치가 채워진 경우에만 조건 필터링 및 영업이익 자동 연산
     const startYM = document.getElementById('contrib-start-ym')?.value || '';
     const endYM = document.getElementById('contrib-end-ym')?.value || '';
     const selectedDept = document.getElementById('contrib-sel-dept')?.value || '';
     const searchKeyword = document.getElementById('contrib-search-farm')?.value.trim().toLowerCase() || '';
 
-    // 🎯 [수정] getMedicineCostMaps() → 공헌이익 탭 전용 약품비 맵 (공헌이익 조회 기간과 동일)
+    // 🎯 [수정] getMedicineCostMaps() → 영업이익 탭 전용 약품비 맵 (영업이익 조회 기간과 동일)
     //    종합 대시보드 기간 필터의 영향을 받지 않음
     //    🎯 [수정] 일반 권한 + 전체 사업부 약품비(benchmarkMedRows) 수신 시 그것을 원천으로 사용
     //       → 관리자와 동일한 약품비 집계 창·사업부 평균이 적용되어 동일 농가 = 동일 결과
@@ -8963,7 +8963,7 @@ function applyContributionFilters(isManualTrigger = false) {
     const isScoped = myDepts.length > 0;
     const isInScope = r => selectedDept ? (r["사업부"] === selectedDept) : (!isScoped || myDepts.includes(r["사업부"]));
 
-    // 🎯 [수정] 농가 검색어를 제외한 조건(기간·출하실적)으로 행 필터 → 농가별 그룹 → 공헌이익 계산
+    // 🎯 [수정] 농가 검색어를 제외한 조건(기간·출하실적)으로 행 필터 → 농가별 그룹 → 영업이익 계산
     const buildFarmList = (srcRows, deptFilter, maps) => {
         const farmGroups = {};
         (srcRows || []).forEach(r => {
@@ -9056,7 +9056,7 @@ function calculateSingleFarmContribution(agg, rows, mPrice, fPrice, medMaps) {
     const inWeight    = (agg.avgInWeightRaw  != null ? agg.avgInWeightRaw  : agg.avgInWeight)  || 0;
     const entrustCost = (agg.costPerHeadRaw  != null ? agg.costPerHeadRaw  : agg.costPerHead)  || 0;
 
-    // 🎯 [수정] 약품비 : 출하 연월 단위 판정 + 출하두수 가중평균 (공헌이익 탭 전용 산출)
+    // 🎯 [수정] 약품비 : 출하 연월 단위 판정 + 출하두수 가중평균 (영업이익 탭 전용 산출)
     const maps = medMaps || buildContribMedicineMaps(
         document.getElementById('contrib-start-ym')?.value || '',
         document.getElementById('contrib-end-ym')?.value || ''
@@ -9188,7 +9188,7 @@ function sortAndRenderContribTable() {
             <tr>
                 <td colspan="14" class="py-16 text-center text-slate-400 bg-white font-bold">
                     <i data-lucide="alert-circle" class="w-8 h-8 mx-auto mb-2 text-slate-300"></i>
-                    조회 조건에 해당되는 농가 공헌이익 데이터가 없습니다.
+                    조회 조건에 해당되는 농가 영업이익 데이터가 없습니다.
                 </td>
             </tr>
         `;
@@ -9313,8 +9313,8 @@ function downloadContribExcel() {
         '관리등급': item.grade || getContribGradeByBEP(item.bepCost),
         '매출액(원/두)': Math.round(item.revenue),
         '매출원가(원/두)': Math.round(item.totalCost),
-        '공헌이익(원/두)': Math.round(item.profit),
-        '총 공헌이익(원)': Math.round(item.totalProfit)
+        '영업이익(원/두)': Math.round(item.profit),
+        '총 영업이익(원)': Math.round(item.totalProfit)
     }));
 
     const ws = XLSX.utils.json_to_sheet(rows);
@@ -9339,7 +9339,7 @@ function downloadContribExcel() {
     showNotification(`📥 농장 ${list.length}개소 엑셀 다운로드를 완료했습니다.`, 'info');
 }
 
-// 🎯 [신규] 공헌이익 상세 및 개별 시뮬레이션 보고서 PDF 다운로드 (A4 가로, 화면 그대로 캡처)
+// 🎯 [신규] 영업이익 상세 및 개별 시뮬레이션 보고서 PDF 다운로드 (A4 가로, 화면 그대로 캡처)
 // 🎯 [신규] 상세 보고서 카드 → PDF 공통 엔진 (A4 가로, 화면 그대로 캡처)
 //   cardId     : 캡처할 카드 id
 //   btnId      : 진행 중 표시할 버튼 id
@@ -9496,7 +9496,7 @@ async function exportReportCardToPdf({ cardId, btnId, getBlocks, fileName, label
     }
 }
 
-// 🎯 공헌이익 상세 및 개별 시뮬레이션 보고서 PDF
+// 🎯 영업이익 상세 및 개별 시뮬레이션 보고서 PDF
 //   박스 단위 : 헤더+요약카드 / 원가 명세+분포 차트 / 월별 추이+AI 코멘트
 function downloadContribDetailPdf() {
     const title = document.getElementById('contrib-inline-title')?.textContent || '';
@@ -9507,7 +9507,7 @@ function downloadContribDetailPdf() {
         cardId: 'contrib-inline-detail-section',
         btnId: 'contrib-pdf-btn',
         getBlocks: c => Array.from(c.children[1]?.children || []).map(el => [el]),
-        fileName: `공헌이익_상세보고서_${farmName}${period ? '_' + period : ''}.pdf`,
+        fileName: `영업이익_상세보고서_${farmName}${period ? '_' + period : ''}.pdf`,
         label: farmName
     });
 }
@@ -9634,17 +9634,17 @@ function resetContributionFilters() {
     const cardEl = document.getElementById('contrib-inline-detail-section');
     if (cardEl) cardEl.classList.add('hidden');
 
-    showNotification('🔄 공헌이익 조건이 초기화되었습니다.', 'info');
+    showNotification('🔄 영업이익 조건이 초기화되었습니다.', 'info');
 }
 
 // =================================================================
-// 🎯 [농가별 공헌이익 분석 & 실시간 GAP 시뮬레이터 통합 연산 엔진]
+// 🎯 [농가별 영업이익 분석 & 실시간 GAP 시뮬레이터 통합 연산 엔진]
 // =================================================================
 
  modalOriginalMetrics = null;
  currentModalFarmCode = "";
 
-// 🎯 1. 공헌이익 모달 열기 및 메인 표 데이터 1:1 바인딩 함수
+// 🎯 1. 영업이익 모달 열기 및 메인 표 데이터 1:1 바인딩 함수
 function openContribInlineDetailModal(farmCodeParam) {
     try {
         if (!farmCodeParam) return;
@@ -9732,7 +9732,7 @@ function openContribInlineDetailModal(farmCodeParam) {
             .replace(/<[^>]*>/g, '')
             .trim() || '미지정';
 
-        if (titleEl) titleEl.textContent = `🔍 [${calcItem.farmName}] 공헌이익 상세 및 개별 시뮬레이션 보고서`;
+        if (titleEl) titleEl.textContent = `🔍 [${calcItem.farmName}] 영업이익 상세 및 개별 시뮬레이션 보고서`;
         // 🎯 [수정] 배지에 담당자 추가
         if (badgeEl) badgeEl.textContent = `사업부: ${calcItem.dept} | 코드: ${calcItem.farmCode} | 담당자: ${managerName}`;
         // 🎯 [추가] 조회 기간 정산건 중 "비고=동물복지"가 있으면 <동물복지> 배지 표시
@@ -9785,10 +9785,10 @@ function closeContribDetailCard() {
 }
 
 // =================================================================
-// 🎯 [신규] 공헌이익 상세 → 종합 대시보드 / 정산 성적 분석 탭 연계
+// 🎯 [신규] 영업이익 상세 → 종합 대시보드 / 정산 성적 분석 탭 연계
 // =================================================================
 
-// 이동 직전 공헌이익 탭의 조회 조건과 대상 농장을 보관
+// 이동 직전 영업이익 탭의 조회 조건과 대상 농장을 보관
 function captureContribReturnCtx() {
     const m = modalOriginalMetrics;
     if (!m) return null;
@@ -9841,7 +9841,7 @@ function goToDashboardMedicineDetail() {
 
     contribReturnCtx = captureContribReturnCtx();
 
-    // 공헌이익 조회 기간을 약품비 집계 구간(2025년 11월~)에 맞춰 잘라 적용. 겹치는 구간이 없을 때만 [전체]
+    // 영업이익 조회 기간을 약품비 집계 구간(2025년 11월~)에 맞춰 잘라 적용. 겹치는 구간이 없을 때만 [전체]
     const periodMsg = applyContribPeriodToDashboard(contribReturnCtx);
 
     // 이 함수가 내부에서 switchMainTab('dashboard') 및 스크롤까지 처리한다.
@@ -9851,7 +9851,7 @@ function goToDashboardMedicineDetail() {
     if (periodMsg && typeof showNotification === 'function') showNotification(periodMsg, 'info');
 }
 
-// 공헌이익 기간(YYYY-MM)을 종합 대시보드 기간 필터로 옮긴다. 안내가 필요하면 메시지를 반환.
+// 영업이익 기간(YYYY-MM)을 종합 대시보드 기간 필터로 옮긴다. 안내가 필요하면 메시지를 반환.
 function applyContribPeriodToDashboard(ctx) {
     const trend = (typeof mappings !== 'undefined' && Array.isArray(mappings.costTrend)) ? mappings.costTrend : [];
     const reqStart = toIsoMonthStr(ctx && ctx.startYM);
@@ -9955,7 +9955,7 @@ function goToSettlementEntrustDetail() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// 배너 클릭 → 공헌이익 분석 복귀 (조회 조건 + 상세 보고서 복원)
+// 배너 클릭 → 영업이익 분석 복귀 (조회 조건 + 상세 보고서 복원)
 function returnToContribAnalysis() {
     const ctx = contribReturnCtx;
     hideContribReturnBanner();
@@ -10127,7 +10127,7 @@ function renderModalTableBody() {
                    + `출하평체         ${f1(m.outWeight)} kg\n`
                    + `지급율           ${f1(m.payRate)} %\n`
                    + `─────────────\n= ${won(base.bepCost)} 원/kg`,
-            profit: `⑨ [합계] 공헌이익 = 매출액 − 매출원가\n`
+            profit: `⑨ [합계] 영업이익 = 매출액 − 매출원가\n`
                   + `매출액     ${won(base.revenue)} 원\n`
                   + `매출원가   ${won(base.totalCost)} 원\n`
                   + `─────────────\n= ${won(base.profit)} 원/두`
@@ -10226,8 +10226,8 @@ function renderModalTableBody() {
                 gapNum: sim.bepCost - base.bepCost, isBEP: true
             },
             {
-                // 🎯 [신규] ⑨ 공헌이익 행
-                name: '⑨ [합계] 공헌이익',
+                // 🎯 [신규] ⑨ 영업이익 행
+                name: '⑨ [합계] 영업이익',
                 baseIndicator: '-',
                 calcVal: formatWon(base.profit),
                 calcTip: calcTips.profit,
@@ -10394,13 +10394,13 @@ function buildContribAmountTips(item) {
             + `간접제조·관리비  ${n(item.indirectCost)} 원\n`
             + `─────────────\n= ${n(item.totalCost)} 원/두`,
 
-        profit: `③ 공헌이익 = 매출액 − 매출원가\n`
+        profit: `③ 영업이익 = 매출액 − 매출원가\n`
               + `매출액     ${n(item.revenue)} 원\n`
               + `매출원가   ${n(item.totalCost)} 원\n`
               + `─────────────\n= ${n(item.profit)} 원/두`,
 
-        total: `④ 총 공헌이익 = 두당 공헌이익 × 출하두수\n`
-             + `두당 공헌이익  ${n(item.profit)} 원\n`
+        total: `④ 총 영업이익 = 두당 영업이익 × 출하두수\n`
+             + `두당 영업이익  ${n(item.profit)} 원\n`
              + `출하두수       ${n(item.outHeads)} 두\n`
              + `─────────────\n= ${n(item.totalProfit)} 원\n`
              + `※ 반올림 전 원본값으로 계산되므로 표시 수치의 단순 곱과 수십 원 차이가 날 수 있습니다.`
@@ -10992,7 +10992,7 @@ function renderContribAchievePanel() {
                 </div>` : ''}
                 <div class="mt-1.5 pt-1.5 border-t border-slate-200 space-y-0.5">
                     ${line('달성 BEP 원가', `${won(r.bepCost)} 원/kg`, 'text-amber-600')}
-                    ${line('두당 공헌이익 개선', `+${won(r.profit - plan.at(0).r.profit)} 원`, 'text-emerald-600')}
+                    ${line('두당 영업이익 개선', `+${won(r.profit - plan.at(0).r.profit)} 원`, 'text-emerald-600')}
                     ${line(`기간 총액 (출하 ${Number(m_outHeadsSafe()).toLocaleString()}두)`, `+${won((r.profit - plan.at(0).r.profit) * m_outHeadsSafe())} 원`, 'text-sunjin-red')}
                 </div>`;
         }
@@ -11322,7 +11322,7 @@ function renderContribBepMetricTrendChart(monthly, metricKey, baseBEP, simBEP) {
                             if (!d) return '';
                             return [
                                 `출하두수: ${d.heads.toLocaleString()} 두`,
-                                `총 공헌이익: ${Math.round(d.totalProfit || 0).toLocaleString()} 원`
+                                `총 영업이익: ${Math.round(d.totalProfit || 0).toLocaleString()} 원`
                             ];
                         }
                     }
@@ -11513,7 +11513,7 @@ function renderContribAIComment(m, sim, inputs) {
                     </div>
                     <div class="mt-1.5 pt-1.5 border-t border-slate-200 space-y-0.5">
                         <div class="flex justify-between gap-2"><span class="text-slate-600">개선 후 BEP 원가</span><b class="text-amber-600 text-right">${won(r.bepCost)} 원/kg</b></div>
-                        <div class="flex justify-between gap-2"><span class="text-slate-600">두당 공헌이익 개선</span><b class="text-emerald-600 text-right">+${won(r.profit - baseProfit)} 원</b></div>
+                        <div class="flex justify-between gap-2"><span class="text-slate-600">두당 영업이익 개선</span><b class="text-emerald-600 text-right">+${won(r.profit - baseProfit)} 원</b></div>
                         <div class="flex justify-between gap-2"><span class="text-slate-600">기간 총액 (출하 ${outHeads.toLocaleString()}두)</span><b class="text-sunjin-red text-right">+${won((r.profit - baseProfit) * outHeads)} 원</b></div>
                     </div>
                 </div>`;
@@ -11526,14 +11526,14 @@ function renderContribAIComment(m, sim, inputs) {
 
     // ══ 블록 2 : 목표 등급 달성 조건 ══
     const needBEP  = bep - next.target;
-    const needCost = needBEP * denom;                 // 두당 원가 절감 = 공헌이익 개선액
+    const needCost = needBEP * denom;                 // 두당 원가 절감 = 영업이익 개선액
 
     html += `
         <div class="p-2.5 bg-blue-50 border border-blue-200 rounded-xl">
             <div class="font-extrabold text-blue-900 mb-1.5">${next.grade}등급 달성 조건 (BEP ${next.target.toLocaleString()} 원/kg 이하)</div>
             <div class="space-y-1 text-slate-700">
                 <div class="flex justify-between"><span>필요 BEP 절감</span><b class="text-blue-700">${won(needBEP)} 원/kg</b></div>
-                <div class="flex justify-between"><span>두당 공헌이익 개선 필요액</span><b class="text-blue-700">${won(needCost)} 원</b></div>
+                <div class="flex justify-between"><span>두당 영업이익 개선 필요액</span><b class="text-blue-700">${won(needCost)} 원</b></div>
                 <div class="flex justify-between"><span>기간 총액 (출하 ${outHeads.toLocaleString()}두)</span><b class="text-sunjin-red">${won(needCost * outHeads)} 원</b></div>
             </div>
         </div>`;
